@@ -28,3 +28,7 @@ The following command will build the test project and run all tests
 
 The following command will build the lib file,
 ```make -f Makefile.bsd all```
+
+### CMake
+
+CMake is now supported in this project
