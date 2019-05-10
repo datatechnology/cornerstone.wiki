@@ -1,0 +1,5 @@
+- [x] Core algorithm, implemented based on TLA+ spec (though the spec does not have timer module)
+- [x] Configuration change support, add or remove servers without any limitation
+- [x] Log compaction
+- [x] **Urgent commit**, enables the leader to ask all other peers to commit one or more logs if commit index is advanced
+- [x] Client request support, for each server, the state machine could get a raft consensus client to send request to the leader, so leader change listener is not required.
